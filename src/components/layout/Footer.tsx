@@ -78,7 +78,7 @@ const Footer = () => {
             <div className="flex flex-col gap-4">
               <div className="text-sm text-gray-600">
                 <p>Nairobi, Kenya</p>
-                <p>+254 123 456 789</p>
+                <p>+254 704 687 138</p>
               </div>
               <div className="flex gap-4">
                 <Link
